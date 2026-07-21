@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Abdallah Alsalamony 👋
 
-<!--
-**arsalamony/arsalamony** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Full-Stack .NET & React Developer from Egypt.
 
-Here are some ideas to get you started:
+I build web applications using ASP.NET Core Web API, Entity Framework Core, SQL Server, React, TypeScript.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+- Backend: ASP.NET Core Web API, ADO.Net, EF Core, Identity, JWT, SQL Server
+- Frontend: React, TypeScript, Material UI, React Router
+- Tools: Git, GitHub, Visual Studio, VS Code, Azure, Vercel
+- Architecture: N-Tier Architecture, Clean Architecture, Repository Pattern, Unit of Work, REST APIs
+
